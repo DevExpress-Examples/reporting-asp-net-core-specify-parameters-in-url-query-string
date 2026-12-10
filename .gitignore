@@ -8,3 +8,10 @@ package-lock.json
 **/wwwroot/js/reporting.thirdparty.bundle.js
 **/wwwroot/js/viewer.part.bundle.js
 **/wwwroot/js/site.thirdparty.bundle.js
+.npmrc
+*.bak
+*.user
+node_modules/
+[Bb]in/
+[Oo]bj/
+.vs/
